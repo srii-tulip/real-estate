@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EstateFlow | Premium Real Estate</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#" class="logo">⌂ Estate<span>Flow</span></a>
+
+    <nav id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#properties">Properties</a>
+        <a href="#features">Why Us</a>
+        <a href="#calculator">EMI Calculator</a>
+    </nav>
+
+    <button class="login-btn" onclick="showMessage('Login feature coming soon!')">
+        Sign In →
+    </button>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="tag">A BETTER WAY TO FIND HOME</span>
+        <h1>Find a place<br>to <em>belong.</em></h1>
+        <p>Discover exceptional properties in Chennai.<br>
+        Your dream home is just one search away.</p>
+        <a href="#properties" class="primary-btn">Explore Properties →</a>
+    </div>
+</section>
+
+<section class="search-container">
+    <div class="tabs">
+        <button class="active" onclick="changeMode('Buy',this)">Buy</button>
+        <button onclick="changeMode('Rent',this)">Rent</button>
+    </div>
+
+    <div class="search-box">
+        <div>
+            <label>LOCATION</label>
+            <input type="text" id="location" placeholder="Enter area or property name">
+        </div>
+
+        <div>
+            <label>PRICE RANGE</label>
+            <select id="budget">
+                <option value="all">Any Budget</option>
+                <option value="low">Under ₹1 Crore</option>
+                <option value="medium">₹1–2 Crore</option>
+                <option value="high">Above ₹2 Crore</option>
+            </select>
+        </div>
+
+        <button class="search-btn" onclick="searchProperties()">⌕ Search</button>
+    </div>
+</section>
+
+<section class="properties section" id="properties">
+    <div class="section-heading">
+        <div>
+            <span class="tag">DISCOVER YOUR NEXT ADDRESS</span>
+            <h2>Homes worth <em>coming home to.</em></h2>
+            <p>Explore handpicked properties across Chennai.</p>
+        </div>
+        <button class="outline-btn" onclick="resetFilters()">Reset Filters ↗</button>
+    </div>
+
+    <div class="property-grid" id="propertyGrid"></div>
+</section>
+
+<section class="features section" id="features">
+    <span class="tag">THE ESTATEFLOW DIFFERENCE</span>
+    <h2>Less searching.<br><em>More certainty.</em></h2>
+
+    <div class="feature-grid">
+        <article>
+            <div class="feature-icon">✓</div>
+            <h3>Verified Listings</h3>
+            <p>Clear property information and a better discovery experience.</p>
+        </article>
+
+        <article>
+            <div class="feature-icon">✦</div>
+            <h3>Smart Discovery</h3>
+            <p>Find homes based on your preferred location and budget.</p>
+        </article>
+
+        <article>
+            <div class="feature-icon">⌖</div>
+            <h3>Easy Site Visits</h3>
+            <p>Connect with property agents and plan your visits.</p>
+        </article>
+    </div>
+</section>
+
+<section class="calculator section" id="calculator">
+    <div>
+        <span class="tag">PLAN YOUR FUTURE</span>
+        <h2>Home Loan EMI<br><em>Calculator.</em></h2>
+        <p>Estimate your monthly home loan payment.</p>
+    </div>
+
+    <div class="calculator-card">
+        <label>Loan Amount (₹)</label>
+        <input type="number" id="loan" value="8000000">
+
+        <label>Interest Rate (%)</label>
+        <input type="number" id="interest" value="8.5" step="0.1">
+
+        <label>Loan Duration (Years)</label>
+        <input type="number" id="years" value="20">
+
+        <button onclick="calculateEMI()">Calculate EMI</button>
+
+        <div class="emi-result">
+            <span>MONTHLY EMI</span>
+            <h2 id="emi">₹0</h2>
+        </div>
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Let's find your <em>place.</em></h2>
+    <button onclick="showMessage('Contact form coming soon!')">Contact Us →</button>
+</section>
+
+<footer>
+    <h2>EstateFlow</h2>
+    <p>Your next chapter starts here.</p>
+    <p>© 2026 EstateFlow. Demo property listings.</p>
+</footer>
+
+<div id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

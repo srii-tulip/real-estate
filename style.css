@@ -1,0 +1,446 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #fbfaf8;
+    color: #172235;
+}
+
+.navbar {
+    height: 80px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 700;
+    text-decoration: none;
+    color: #17283e;
+}
+
+.logo span {
+    color: #b48b58;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #5e6875;
+    font-size: 13px;
+}
+
+.login-btn,
+.primary-btn,
+.search-btn,
+.calculator-card button,
+.contact button {
+    background: #b48b58;
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.menu-btn {
+    display: none;
+    border: none;
+    background: transparent;
+    font-size: 23px;
+}
+
+.hero {
+    min-height: 570px;
+    background:
+        linear-gradient(90deg, rgba(12,24,40,.9), rgba(12,24,40,.2)),
+        url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1800')
+        center/cover;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.tag {
+    color: #b48b58;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 68px;
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+em {
+    color: #c8a477;
+}
+
+.hero p {
+    color: #ddd;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.primary-btn {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.search-container {
+    width: 85%;
+    margin: -35px auto 70px;
+    position: relative;
+    background: white;
+    padding: 20px;
+    box-shadow: 0 10px 35px #00000010;
+}
+
+.tabs {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+.tabs button {
+    padding: 12px 25px;
+    border: none;
+    background: #eee;
+    cursor: pointer;
+}
+
+.tabs button.active {
+    background: #17283e;
+    color: white;
+}
+
+.search-box {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr auto;
+    gap: 20px;
+    align-items: end;
+}
+
+.search-box label,
+.calculator-card label {
+    display: block;
+    font-size: 11px;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.search-box input,
+.search-box select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #eee;
+    outline: none;
+    background: white;
+}
+
+.section {
+    padding: 80px 9%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    margin: 15px 0;
+}
+
+.section p {
+    color: #858b95;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.outline-btn {
+    background: transparent;
+    border: 1px solid #b48b58;
+    color: #a17c51;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+
+.property-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.property-card {
+    background: white;
+    border: 1px solid #eee;
+    transition: .3s;
+}
+
+.property-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px #00000012;
+}
+
+.property-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.property-info {
+    padding: 20px;
+}
+
+.property-info small {
+    color: #a17c51;
+}
+
+.property-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    margin: 12px 0;
+}
+
+.property-info p {
+    margin: 8px 0;
+}
+
+.property-price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+    margin-top: 15px;
+}
+
+.property-price strong {
+    font-size: 19px;
+}
+
+.property-price button {
+    border: none;
+    background: none;
+    color: #b48b58;
+    cursor: pointer;
+}
+
+.features {
+    background: #17283e;
+    color: white;
+}
+
+.features h2 {
+    margin-bottom: 35px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-grid article {
+    border: 1px solid #ffffff30;
+    padding: 25px;
+}
+
+.feature-icon {
+    font-size: 25px;
+    color: #c8a477;
+}
+
+.feature-grid h3 {
+    margin: 15px 0;
+}
+
+.feature-grid p {
+    color: #bdc5ce;
+}
+
+.calculator {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.calculator-card {
+    background: white;
+    padding: 30px;
+    box-shadow: 0 10px 35px #0000000d;
+}
+
+.calculator-card input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+}
+
+.calculator-card button {
+    width: 100%;
+}
+
+.emi-result {
+    background: #17283e;
+    color: white;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.emi-result span {
+    color: #c8a477;
+    font-size: 11px;
+}
+
+.contact {
+    background: #eee9e1;
+    padding: 55px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contact h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+}
+
+footer {
+    background: #101c2d;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+footer p {
+    color: #aab3bf;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+#toast {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #17283e;
+    color: white;
+    padding: 14px 22px;
+    display: none;
+    z-index: 10;
+    font-size: 13px;
+}
+
+@media(max-width: 850px) {
+    .navbar {
+        padding: 0 5%;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    .property-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .search-box {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .search-btn {
+        grid-column: 1 / -1;
+    }
+}
+
+@media(max-width: 600px) {
+    nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        right: 0;
+        background: white;
+        padding: 25px;
+        flex-direction: column;
+        z-index: 5;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .login-btn {
+        padding: 10px;
+        font-size: 11px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 50px 7%;
+    }
+
+    .search-box,
+    .property-grid,
+    .feature-grid,
+    .calculator {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .section-heading,
+    .contact {
+        display: block;
+    }
+
+    .outline-btn,
+    .contact button {
+        margin-top: 20px;
+    }
+
+    .section h2 {
+        font-size: 34px;
+    }
+}
